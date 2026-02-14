@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>hugo test :D</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on hugo test :D</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 14 Feb 2026 05:30:45 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amélie: Kindness Despite Cynicism</title>
+      <link>http://localhost:1313/posts/amelie/</link>
+      <pubDate>Sat, 14 Feb 2026 05:30:45 -0500</pubDate>
+      <guid>http://localhost:1313/posts/amelie/</guid>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Amélie - the only movie to &lt;em&gt;literally&lt;/em&gt; change my life.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;In 2001, Jean-Pierre Juenet&amp;rsquo;s &lt;em&gt;Amélie&lt;/em&gt; quietly arrived in theaters and left an enduring mark on cinema. At an initial glance, the film is a whimsical Parisian fairy tale. It follows an introverted waitress - Amélie - who dedicates her life to bringing daily joy to others. However, underneath all its charm and flightiness lies the deeply relevant question - what role does kindness play in a world often driven by self-interest and cynicism?&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Being Mean to AI Is Deontologically Bad for Your Soul</title>
+      <link>http://localhost:1313/posts/ai-ethics/</link>
+      <pubDate>Sat, 14 Feb 2026 05:30:45 -0500</pubDate>
+      <guid>http://localhost:1313/posts/ai-ethics/</guid>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;(Briefly) On the metaethics of how we speak to AI.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;We don&amp;rsquo;t understand consciousness. We don&amp;rsquo;t know where it comes from, how it works, why it ends - or if it even ends at all. Some say it arises from complex biological processes; neural patterns firing in precise configs. Others argue that it is a property of information itself, some sort of emergent awareness that arises whenever a system reaches sufficient complexity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Favorite Algorithm: ACO</title>
+      <link>http://localhost:1313/posts/aco/</link>
+      <pubDate>Sat, 14 Feb 2026 05:30:45 -0500</pubDate>
+      <guid>http://localhost:1313/posts/aco/</guid>
+      <description>&lt;p&gt;One of my favorite little things about life is seeing a swarm of ants carry a small piece of food back to home base. On an individual level, ants are small and unimpressive, but together, they display a remarkable sight - finding the shortest path from a food source back to the colony. This collective behavior inspired - what I believe to be - the most fascinating algorithm in all of CS: Ant Colony Optimization (AC0).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On Verbosity in Research (and Software)</title>
+      <link>http://localhost:1313/posts/verbosity/</link>
+      <pubDate>Sat, 14 Feb 2026 05:30:45 -0500</pubDate>
+      <guid>http://localhost:1313/posts/verbosity/</guid>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Tackling the wordiness of research, and it&amp;rsquo;s reflection in software syntax&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve noticed something over time, and it&amp;rsquo;s been gnawing at me more and more: verbosity in academia and research. This isn&amp;rsquo;t a problem unique to software, of course - it shows up in every field, every niche, every industry - but in software, I feel it is particularly bad.&lt;/p&gt;&#xA;&lt;p&gt;Now, I&amp;rsquo;m not entirely sure why this is. Maybe it&amp;rsquo;s because some people only care about the purely technical side of things. They don&amp;rsquo;t care about bridging the gap between creating an algorithm or a technique or a piece of software and actually explaining it clearly to another human being. Or maybe it&amp;rsquo;s the opposite - maybe it is intetional.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
